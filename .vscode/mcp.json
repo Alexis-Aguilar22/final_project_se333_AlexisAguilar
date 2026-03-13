@@ -1,0 +1,13 @@
+{
+	"servers": {
+		"se333-MCP-server": {
+			"url": "http://192.168.1.198:8000/sse",
+			"type": "http"
+		},
+		"github": {
+			"url": "https://api.githubcopilot.com/mcp/",
+			"type": "http"
+		}
+	},
+	"inputs": []
+}
