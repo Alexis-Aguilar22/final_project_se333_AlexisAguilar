@@ -95,6 +95,33 @@ class OwnerTests {
 		Visit visit = new Visit();
 
 		assertThrows(IllegalArgumentException.class, () -> owner.addVisit(null, visit));
+		assertThrows(IllegalArgumentException.class, () -> owner.addVisit(1, null));
+	}
+
+	@Test
+	void addVisitThrowsWhenPetNotFound() {
+		Owner owner = new Owner();
+		Visit visit = new Visit();
+		visit.setDescription("Checkup");
+
+		assertThrows(IllegalArgumentException.class, () -> owner.addVisit(999, visit));
+	}
+
+	@Test
+	void addVisitSuccessfullyAddsToPet() {
+		Owner owner = new Owner();
+		Pet pet = new Pet();
+		pet.setName("Fluffy");
+		owner.addPet(pet); // add while new
+		pet.setId(1); // now not new
+
+		Visit visit = new Visit();
+		visit.setDescription("Annual checkup");
+
+		owner.addVisit(1, visit);
+
+		assertEquals(1, pet.getVisits().size());
+		assertTrue(pet.getVisits().contains(visit));
 	}
 
 }
