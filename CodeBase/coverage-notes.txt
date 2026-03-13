@@ -1,0 +1,29 @@
+Seed / initial state after adding the smoke test:
+Instruction coverage: 28%
+Branch coverage: 19%
+Line coverage: 36%
+Method coverage: 47%
+
+Iteration 1:
+Instruction coverage: 25%
+Branch coverage: 19%
+Line coverage: 31%
+Method coverage: 42%
+
+Iteration 2:
+Instruction coverage: 27%
+Branch coverage: 19%
+Line coverage: 35%
+Method coverage: 45%
+
+Iteration 3 / Final:
+Instruction coverage: 28%
+Branch coverage: 19%
+Line coverage: 36%
+Method coverage: 47%
+
+Final observations:
+Lowest-covered package or class: org.springframework.samples.petclinic (7%) and org.springframework.samples.petclinic.vet (9%)
+Most improved package or class: org.springframework.samples.petclinic.system (74%) and org.springframework.samples.petclinic.model (83%)
+Bug found by generated tests? yes
+If yes, what bug: generated tests initially used incorrect assumptions about Owner.addVisit and had to be corrected before the suite passed
