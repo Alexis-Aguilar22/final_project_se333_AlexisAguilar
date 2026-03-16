@@ -16,6 +16,7 @@ This project uses Model Context Protocol (MCP), JaCoCo, and GitHub-based iterati
 
 ### Repository Structure
 
+```text
 final_project_se333_AlexisAguilar/
 ├── projectAnalyzed/
 ├── CodeBase/
@@ -158,3 +159,8 @@ Reflection Summary
 This project showed that AI can speed up test generation and coverage exploration, but it still needs human oversight. The most useful pattern was small, focused, repeatedly validated changes guided by JaCoCo rather than guesswork.
 Final Notes
 This project demonstrates AI-assisted testing with MCP integration, JaCoCo feedback, iterative improvement, and Git-based traceability.
+
+Demo Video link:
+https://drive.google.com/file/d/1DKBu50CV4KtBtdflnRsx4jrVM_8x74Hu/view?usp=sharing
+
+
