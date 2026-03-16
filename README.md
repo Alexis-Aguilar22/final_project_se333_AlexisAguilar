@@ -23,6 +23,7 @@ final_project_se333_AlexisAguilar/
 ├── README.md
 ├── report/
 └── demo/
+
 MCP Tool / API Documentation
 se333-MCP-server/add
 Starter MCP tool used to verify that VS Code could connect to the server.
